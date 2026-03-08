@@ -1,2 +1,4 @@
-def filter_merchandise_claims(data_list):
-return [item for item in data_list if item['type'] == 'Merchandise_Complaint']
+APPROVED_SOURCES = ["Phone", "Web", "Email"]
+
+def validate_source(source_name):
+    return source_name in APPROVED_SOURCES
